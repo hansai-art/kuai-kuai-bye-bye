@@ -204,4 +204,4 @@ Adobe JSX 已做 JavaScript 語法檢查，尚未在 Photoshop／After Effects �
 
 MIT 授權適用於本專案提供的程式與文件。官方乖乖包裝圖檔不是本專案創作，也不因放入此倉庫而改變原有著作權、商標權或授權條件；使用者應依自己的授權範圍使用。商品圖來源：[乖乖官方網站](https://www.kuai.com.tw/web/product/product_in.jsp?lang=tw&pd_id=PD1703181127376)。
 
-**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
